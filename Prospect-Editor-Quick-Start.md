@@ -17,6 +17,24 @@ Use this page for first-time setup and safe editing.
 5. Apply only the changes you understand.
 6. Click **Save**.
 
+## What You Will See
+
+### Metadata tab
+
+Core prospect fields (lobby name, prospect ID, difficulty, drop point, claimed account, prospect state, elapsed time, cost/reward, insurance, no-respawns).
+
+![Metadata tab](images/editor/metadata.png)
+
+### Members tab
+
+Grid of associated members (account, character, user ID, slot, experience, status, settled, currently playing).
+
+![Members tab](images/editor/players.png)
+
+### Mounts tab (dedicated editor)
+
+Mounts open in a dedicated editor window with Overview, Genetics, Talents, and Advanced tabs. See the [Prospect Editor Advanced Deep Dive](Advanced-Prospect-Editor) for details.
+
 ## Safety Rules Before You Edit
 
 - Make an external backup copy before editing any prospect/save file.

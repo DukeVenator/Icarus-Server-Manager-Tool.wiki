@@ -35,6 +35,8 @@ This wiki is the practical guide for both tools in this repository.
 - Use advanced mount species swap/remap flows.
 - Export decoded recorder data and inspect raw fields.
 
+![Prospect Editor — Metadata tab](images/editor/metadata.png)
+
 ## Safety Note for Prospect Editor
 
 Always keep external backups before editing saves. You are responsible for edits you apply, and maintainers are not liable for corrupted or incompatible save files.

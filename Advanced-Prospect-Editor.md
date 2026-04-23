@@ -11,7 +11,11 @@ This page is for people doing bigger prospect edits and mount work.
 
 ## Mount Species Swap and Talent Remap
 
-Species swap has a preview so you can check talent remap changes before applying.
+Species swap has a preview so you can check talent remap changes before applying. The mount editor's **Overview** tab is where you pick a new species, preview the swap, and apply it. The **Talents** tab lists current talents and ranks so you can confirm what the remap will touch.
+
+![Mount editor — Overview tab with species swap](images/editor/mountwizard.png)
+
+![Mount editor — Talents tab](images/editor/mounttalent.png)
 
 ### Practical advice
 - Always review preview output before clicking apply.
@@ -26,13 +30,19 @@ Species swap has a preview so you can check talent remap changes before applying
 
 The editor clamps risky value ranges during apply/save and gives a radar view for genetics.
 
+![Mount editor — Genetics tab with radar view](images/editor/mountradar.png)
+
 ### Practical advice
 - Use this as a safety net, not permission to make extreme edits.
 - Do small changes and verify in game.
 
 ## Recorder Inspector (Advanced Only)
 
-Recorder Inspector gives low-level field access through quick-grid and wizard modes.
+Recorder Inspector gives low-level field access through quick-grid and wizard modes. You can open it from the main editor's **Characters** tab (to inspect per-character actor/component records) or from the mount editor's **Advanced** tab (to inspect raw mount recorder fields).
+
+![Characters tab with Recorder Inspector open](images/editor/characters.png)
+
+![Mount editor — Advanced tab with raw recorder fields](images/editor/mountraw.png)
 
 ### Practical advice
 - Only touch fields you understand.
@@ -61,7 +71,9 @@ Before saving, the editor checks key data and shows danger warnings for risky ac
 - `Raw`: fastest export.
 - `Enriched`: extra metadata and summaries for deeper analysis.
 
-Use export when troubleshooting or sharing debugging details.
+Use export when troubleshooting or sharing debugging details. The **Diagnostics** tab lists all diagnostic-class components found in the prospect save and lets you inspect or remove selected entries — useful when a prospect fails to load in game and you need to narrow down the cause.
+
+![Diagnostics tab](images/editor/diag.png)
 
 ## Updates and Theme
 
