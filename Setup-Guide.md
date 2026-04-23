@@ -1,40 +1,35 @@
-# Setup Guide
+# Server Manager Quick Start
 
-Use this for a clean first-time setup.
+Use this for a clean first-time setup of the dedicated server manager.
 
 ## Requirements
 
 - Windows machine
 - `.NET 8 Desktop Runtime`
-- Disk space for server files
-- Internet access for SteamCMD download/update
+- Free disk space for server files
+- Internet access for SteamCMD
 
-## Install the manager
+## 10-Minute First Setup
 
-1. Download the latest release zip from:
-   `https://github.com/DukeVenator/Icarus-Server-Manager-Tool/releases/latest`
-2. Extract to a folder of your choice.
-3. Run `IcarusServerManager.exe`.
+1. Download the latest manager zip from GitHub releases.
+2. Extract and run `IcarusServerManager.exe`.
+3. Open **Manager Settings**.
+4. Set **Server install folder** (or run **Setup wizard**).
+5. Click **Install/Update Server** and wait for completion.
+6. Open **Server Settings** and set server name, ports, and game options.
+7. Click **Save to INI**.
+8. Click **Save Manager Options**.
+9. Click **Start Server**.
 
-## First-time configuration
+## First Startup Checklist
 
-1. Open **Manager Settings**.
-2. Set your **Server install folder**.
-3. Click **Install/Update Server** and wait for completion.
-4. Open **Server Settings** and configure server name, ports, and other options.
-5. Click **Save to INI**.
-6. Click **Save Manager Options**.
-7. Click **Start Server**.
+- Console shows normal startup lines (no repeated fatal errors).
+- Your game/query ports match firewall and router rules.
+- If Discord webhook is enabled, test one event first (start/stop).
 
-## Verify startup
+## Recommended First-Day Defaults
 
-- Check the **Console** tab for normal startup logs.
-- Confirm ports match your firewall/router rules.
-- If using automation or webhooks, test each toggle one at a time.
-
-## Recommended first-day defaults
-
-- Keep restart policies conservative until stable.
+- Keep restart policies conservative until your server is stable.
 - Keep logging preset at **Balanced**.
-- Enable auto-scroll in console.
-- Use the dark theme (default) for readability.
+- Do one manual stop/start before enabling automated restarts.
+- Create an INI backup before major server setting changes.

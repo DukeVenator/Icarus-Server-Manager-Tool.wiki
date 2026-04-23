@@ -1,23 +1,40 @@
-# Icarus Server Manager Wiki
+# Icarus Server Manager + Prospect Editor Wiki
 
-This wiki is the practical guide for running and troubleshooting the manager.
+This wiki is the practical guide for both tools in this repository.
 
-## Start here
+## Start Here
 
-- [Setup Guide](Setup-Guide)
+- [Server Manager Quick Start](Setup-Guide)
+- [Prospect Editor Quick Start](Prospect-Editor-Quick-Start)
 - [Common Issues](Common-Issues)
 - [FAQ](FAQ)
-- [Advanced Features](Advanced-Features)
+- [Advanced Features Index](Advanced-Features)
+- [Release Tagging and CI](Release-Tagging-and-CI)
 
-## Project links
+## Want More Detail?
+
+- [Server Manager Advanced Deep Dive](Advanced-Server-Manager)
+- [Prospect Editor Advanced Deep Dive](Advanced-Prospect-Editor)
+
+## Project Links
 
 - Repository: [Icarus-Server-Manager-Tool](https://github.com/DukeVenator/Icarus-Server-Manager-Tool)
-- Latest release: [Downloads](https://github.com/DukeVenator/Icarus-Server-Manager-Tool/releases/latest)
+- Releases list: [GitHub Releases](https://github.com/DukeVenator/Icarus-Server-Manager-Tool/releases)
 
-## What this app helps with
+## What These Tools Help With
 
-- Install/update Icarus dedicated server with SteamCMD
-- Manage server settings without hand-editing INI files
-- Start/stop/restart with automation policies
-- Monitor logs, players, and system stats
-- Optional Discord webhook notifications
+### Server Manager
+- Install/update the dedicated server with SteamCMD.
+- Configure server settings in a UI.
+- Run automation for restart policies and maintenance windows.
+- Monitor health, logs, and player activity hints.
+
+### Prospect Editor
+- Edit decoded prospect JSON with form-driven tabs.
+- Safely adjust metadata, members, mounts, and custom settings.
+- Use advanced mount species swap/remap flows.
+- Export decoded recorder data and inspect raw fields.
+
+## Safety Note for Prospect Editor
+
+Always keep external backups before editing saves. You are responsible for edits you apply, and maintainers are not liable for corrupted or incompatible save files.

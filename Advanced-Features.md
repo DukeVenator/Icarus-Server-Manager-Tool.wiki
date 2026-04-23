@@ -1,51 +1,30 @@
-# Advanced Features
+# Advanced Features Index
 
-## Restart policies
+Use this page as a navigation hub for detailed advanced guides.
 
-You can combine policy types:
-- Interval restart
-- Crash recovery restart
-- Empty-server restart
-- High-memory restart
+## Server Manager
 
-Start simple, then tighten thresholds after observing live behavior.
+- [Server Manager Advanced Deep Dive](Advanced-Server-Manager)
+  - Restart policy engine behavior
+  - Graceful shutdown semantics
+  - Scheduled update windows
+  - Discord automation model
+  - Console filtering and metrics internals
+  - Presets, backups, and self-update pipeline
 
-## Console filtering presets
+## Prospect Editor
 
-Choose from:
-- Minimal
-- Balanced
-- Verbose
-- QuietGame
-- Custom
+- [Prospect Editor Advanced Deep Dive](Advanced-Prospect-Editor)
+  - Mount species swap/remap and clamping
+  - Recorder inspector editing modes
+  - Dirty-state tracking and revert behavior
+  - Validation, danger prompts, and safety model
+  - Decoded export pipeline
+  - Update flow and theme persistence
 
-Use these to reduce noise while keeping important signals visible.
+## Related Pages
 
-## Discord automation
-
-Webhook supports per-event toggles such as:
-- Start/stop/restart
-- Unexpected exit
-- Restart warnings/failures
-- Scheduled update window
-- Player and gameplay hints
-
-Use throttle settings to prevent message spam.
-
-## Scheduled updates
-
-Enable update schedule time in manager settings to align restart windows with low-player periods.
-
-## Stats and operations view
-
-Use the stats tab to monitor:
-- CPU and memory trend history
-- Uptime
-- Restart history
-- Player-related hints from logs
-
-## Presets, backup, and migration
-
-- Save/load server presets for repeatable configurations
-- Back up prospect/world data before major changes
-- Export/import manager config bundles for new hosts
+- [Server Manager Quick Start](Setup-Guide)
+- [Prospect Editor Quick Start](Prospect-Editor-Quick-Start)
+- [Release Tagging and CI](Release-Tagging-and-CI)
+- [Common Issues](Common-Issues)
